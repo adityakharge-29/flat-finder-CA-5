@@ -1,7 +1,7 @@
 
 // TODO (Task 4c): this page must be rendered fresh on every request.
 import dynamic from "next/dynamic";
-export {dynamic = "force-dynamic" };
+export {dynamic, "force-dynamic" };
 
 export default function AvailabilityPage() {
   const checkedAt = new Date().toLocaleTimeString("en-IN");
