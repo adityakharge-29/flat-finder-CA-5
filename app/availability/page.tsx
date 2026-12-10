@@ -1,6 +1,5 @@
 
 // TODO (Task 4c): this page must be rendered fresh on every request.
-import dynamic from "next/dynamic";
 export const dynamic = "force-dynamic";
 
 
