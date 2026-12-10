@@ -1,7 +1,7 @@
 import Link from "next/link";
 import ListedAgo from "@/components/ListedAgo";
 import { Listing } from "@/lib/listings";
-
+import Image from "next/image";
 type Props = {
   listing: Listing;
 };
@@ -11,7 +11,7 @@ export default function FlatCard({ listing }: Props) {
     <div className="card">
       <div className="photo">
         {/* TODO (Task 4a): replace this <img> with the Image component from next/image. */}
-        <img src={listing.photo} alt={listing.title} />
+        <Image src={listing.photo} alt={listing.title} width={300} height={200} />
       </div>
       <div className="card-body">
         <h3>{listing.title}</h3>

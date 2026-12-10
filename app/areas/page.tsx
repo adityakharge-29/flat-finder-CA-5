@@ -1,6 +1,7 @@
 import { listings } from "@/lib/listings";
 
 // TODO (Task 4c): rebuild this page at most once every hour.
+export const revalidate = 3600;
 
 export default function AreasPage() {
   const areas: string[] = [];

@@ -15,3 +15,4 @@ main { max-width: 1000px; margin: 0 auto; padding: 24px; }
 .map-box { height: 220px; border: 1px solid #e5e7eb; border-radius: 12px; background: #eef2f7; display: flex; align-items: center; justify-content: center; margin-top: 16px; }
 
 /* TODO (Task 1a): turn .grid into a 3-column grid, and 1 column on screens 600px wide or less. */
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
